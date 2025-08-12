@@ -1,0 +1,116 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "模块描述"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "LiveEventBus"
+    },
+    {
+      "name": "Send_a_message",
+      "value": "发送消息"
+    },
+    {
+      "name": "Send_a_message_to_a_subscriber_registered_with_observeForever",
+      "value": "发送消息给observeForever()注册的订阅者"
+    },
+    {
+      "name": "Unregister_observeForever",
+      "value": "取消observeForever()的订阅者"
+    },
+    {
+      "name": "Reregister_observeForever",
+      "value": "重新注册observeForever()的订阅者"
+    },
+    {
+      "name": "Start_a_new_ability_to_test_close_all",
+      "value": "Start一个新的Ability（测试close all）"
+    },
+    {
+      "name": "Close_all_abilities",
+      "value": "关闭All Ability"
+    },
+    {
+      "name": "Send_a_message_to_Sticky_Receiver",
+      "value": "发送消息给Sticky Receiver"
+    },
+    {
+      "name": "Start_Sticky_Ability_Test_Sticky",
+      "value": "Start Sticky Ability（测试Sticky）"
+    },
+    {
+      "name": "Test_the_issue_of_PostValue_losing_messages",
+      "value": "测试PostValue会丢失消息的问题"
+    },
+    {
+      "name": "Test_the_issue_of_dynamically_registering_an_observer",
+      "value": "测试动态注册一个Observer会收到之前发送的消息的问题"
+    },
+    {
+      "name": "Send_a_message_to_the_previously_dynamically_registered_observer",
+      "value": "发送的消息给之前动态注册的Observer"
+    },
+    {
+      "name": "Test_the_active_level_of_the_observer",
+      "value": "测试Observer active level"
+    },
+    {
+      "name": "Test_cross_process_message_sending",
+      "value": "测试跨进程发送消息"
+    },
+    {
+      "name": "Test_deferred_sending_with_lifecycle",
+      "value": "测试延迟发送带生命周期"
+    },
+    {
+      "name": "Send_an_in_app_broadcast",
+      "value": "发送App内广播"
+    },
+    {
+      "name": "Send_a_global_broadcast",
+      "value": "发送全局广播"
+    },
+    {
+      "name": "Cancel_an_in_app_broadcast",
+      "value": "取消App内广播"
+    },
+    {
+      "name": "Send_a_demo_event",
+      "value": "发送DemoEvent"
+    },
+    {
+      "name": "Send_a_message_to_a_stopped_ability",
+      "value": "发送消息给已经Stop的Ability"
+    },
+    {
+      "name": "Send_a_message_after_a_delay_of_2_seconds_without_a_lifecycle",
+      "value": "发送延迟2s不带生命周期"
+    },
+    {
+      "name": "Send_a_message_after_a_delay_of_2_seconds_with_a_lifecycle",
+      "value": "发送延迟2s带生命周期"
+    },
+    {
+      "name": "Send_multiple_messages_after_a_delay_of_2_seconds_with_a_lifecycle",
+      "value": "连续多次发送延迟2s带生命周期"
+    },
+    {
+      "name": "Message_received_by_the_observer_registered_with_observeSticky",
+      "value": "observeSticky注册的观察者收到消息: "
+    },
+    {
+      "name": "Message_received_by_the_observer_registered_with_observeStickyForever",
+      "value": "observeStickyForever注册的观察者收到消息: "
+    },
+    {
+      "name": "Sticky_page_initialization",
+      "value": "sticky 页面初始化"
+    }
+  ]
+}

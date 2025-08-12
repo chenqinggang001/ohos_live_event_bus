@@ -1,0 +1,116 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "LiveEventBus"
+    },
+    {
+      "name": "Send_a_message",
+      "value": "Send a message"
+    },
+    {
+      "name": "Send_a_message_to_a_subscriber_registered_with_observeForever",
+      "value": "Send a message to a subscriber registered with observeForever()"
+    },
+    {
+      "name": "Unregister_observeForever",
+      "value": "Unregister observeForever()"
+    },
+    {
+      "name": "Reregister_observeForever",
+      "value": "Reregister observeForever()"
+    },
+    {
+      "name": "Start_a_new_ability_to_test_close_all",
+      "value": "Start a new ability (to test close all)"
+    },
+    {
+      "name": "Close_all_abilities",
+      "value": "Close all abilities"
+    },
+    {
+      "name": "Send_a_message_to_Sticky_Receiver",
+      "value": "Send a message to Sticky Receiver"
+    },
+    {
+      "name": "Start_Sticky_Ability_Test_Sticky",
+      "value": "Start Sticky Ability（Test Sticky）"
+    },
+    {
+      "name": "Test_the_issue_of_PostValue_losing_messages",
+      "value": "Test the issue of PostValue losing messages"
+    },
+    {
+      "name": "Test_the_issue_of_dynamically_registering_an_observer",
+      "value": "Test the issue of dynamically registering an observer to receive previously sent messages"
+    },
+    {
+      "name": "Send_a_message_to_the_previously_dynamically_registered_observer",
+      "value": "Send a message to the previously dynamically registered observer"
+    },
+    {
+      "name": "Test_the_active_level_of_the_observer",
+      "value": "Test the active level of the observer"
+    },
+    {
+      "name": "Test_cross_process_message_sending",
+      "value": "Test cross-process message sending"
+    },
+    {
+      "name": "Test_deferred_sending_with_lifecycle",
+      "value": "Test deferred sending with lifecycle"
+    },
+    {
+      "name": "Send_an_in_app_broadcast",
+      "value": "Send an in-app broadcast"
+    },
+    {
+      "name": "Send_a_global_broadcast",
+      "value": "Send a global broadcast"
+    },
+    {
+      "name": "Cancel_an_in_app_broadcast",
+      "value": "Cancel an in-app broadcast"
+    },
+    {
+      "name": "Send_a_demo_event",
+      "value": "Send a demo event"
+    },
+    {
+      "name": "Send_a_message_to_a_stopped_ability",
+      "value": "Send a message to a stopped ability"
+    },
+    {
+      "name": "Send_a_message_after_a_delay_of_2_seconds_without_a_lifecycle",
+      "value": "Send a message after a delay of 2 seconds without a lifecycle"
+    },
+    {
+      "name": "Send_a_message_after_a_delay_of_2_seconds_with_a_lifecycle",
+      "value": "Send a message after a delay of 2 seconds with a lifecycle"
+    },
+    {
+      "name": "Send_multiple_messages_after_a_delay_of_2_seconds_with_a_lifecycle",
+      "value": "Send multiple messages after a delay of 2 seconds with a lifecycle"
+    },
+    {
+      "name": "Message_received_by_the_observer_registered_with_observeSticky",
+      "value": "Message received by the observer registered with observeSticky: "
+    },
+    {
+      "name": "Message_received_by_the_observer_registered_with_observeStickyForever",
+      "value": "Message received by the observer registered with observeStickyForever: "
+    },
+    {
+      "name": "Sticky_page_initialization",
+      "value": "Sticky page initialization"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "license": "Apache License 2.0",
+  "devDependencies": {
+    "@ohos/hypium": "1.0.6"
+  },
+  "name": "liveeventbus",
+  "description": "LiveEventBus消息总线，支持Sticky，支持跨进程，支持跨APP广播",
+  "repository": {},
+  "version": "2.1.2",
+  "dependencies": {
+    "@ohos/hypium": "1.0.6"
+  }
+}

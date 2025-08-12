@@ -1,0 +1,16 @@
+{
+  "license": "Apache License 2.0",
+  "types": "",
+  "devDependencies": {},
+  "keywords": [
+    "liveeventbus",
+    "OpenHarmony"
+  ],
+  "author": "hihope",
+  "name": "@ohos/liveeventbus",
+  "description": "LiveEventBus消息总线，支持Sticky，支持跨进程，支持跨APP广播",
+  "main": "index.ts",
+  "repository": "https://gitcode.com/openharmony-sig/ohos_live_event_bus",
+  "version": "2.1.2",
+  "dependencies": {}
+}

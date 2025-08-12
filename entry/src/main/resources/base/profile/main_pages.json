@@ -1,0 +1,8 @@
+{
+  "src": [
+    "pages/demo",
+    "pages/Sticky",
+    "pages/PostDelay",
+    "pages/ObserverAbilityLevel"
+  ]
+}
